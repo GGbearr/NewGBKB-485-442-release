@@ -1,0 +1,10 @@
+.\objects\cmp_user.o: ..\..\..\Driver\src\cmp_user.c
+.\objects\cmp_user.o: ..\..\..\Device\Include\BAT32G127.h
+.\objects\cmp_user.o: F:\ADesigned_Soft\KeilV539\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm0plus.h
+.\objects\cmp_user.o: F:\ADesigned_Soft\KeilV539\Keil_V5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\cmp_user.o: F:\ADesigned_Soft\KeilV539\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h
+.\objects\cmp_user.o: F:\ADesigned_Soft\KeilV539\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h
+.\objects\cmp_user.o: F:\ADesigned_Soft\KeilV539\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h
+.\objects\cmp_user.o: ..\..\..\Device\Include\system_BAT32G127.h
+.\objects\cmp_user.o: ..\..\..\Driver\inc\cmp.h
+.\objects\cmp_user.o: ..\..\..\Device\Source\userdefine.h
