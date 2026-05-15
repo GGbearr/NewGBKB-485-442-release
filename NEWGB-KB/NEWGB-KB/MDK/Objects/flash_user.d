@@ -1,0 +1,11 @@
+.\objects\flash_user.o: ..\..\..\Driver\src\flash_user.c
+.\objects\flash_user.o: ..\..\..\Device\Include\BAT32G127.h
+.\objects\flash_user.o: F:\ADesigned_Soft\KeilV539\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm0plus.h
+.\objects\flash_user.o: F:\ADesigned_Soft\KeilV539\Keil_V5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\flash_user.o: F:\ADesigned_Soft\KeilV539\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h
+.\objects\flash_user.o: F:\ADesigned_Soft\KeilV539\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h
+.\objects\flash_user.o: F:\ADesigned_Soft\KeilV539\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h
+.\objects\flash_user.o: ..\..\..\Device\Include\system_BAT32G127.h
+.\objects\flash_user.o: ..\..\..\Driver\inc\flash.h
+.\objects\flash_user.o: ..\..\..\Device\Source\userdefine.h
+.\objects\flash_user.o: F:\ADesigned_Soft\KeilV539\Keil_V5\ARM\ARMCC\Bin\..\include\math.h

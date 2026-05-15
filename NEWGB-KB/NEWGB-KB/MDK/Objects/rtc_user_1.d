@@ -1,0 +1,12 @@
+.\objects\rtc_user_1.o: ..\..\..\Driver\src\rtc_user.c
+.\objects\rtc_user_1.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+.\objects\rtc_user_1.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\math.h
+.\objects\rtc_user_1.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+.\objects\rtc_user_1.o: ..\..\..\Device\Include\BAT32G127.h
+.\objects\rtc_user_1.o: C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.6.0\CMSIS\Core\Include\core_cm0plus.h
+.\objects\rtc_user_1.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\rtc_user_1.o: C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.6.0\CMSIS\Core\Include\cmsis_version.h
+.\objects\rtc_user_1.o: C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.6.0\CMSIS\Core\Include\cmsis_compiler.h
+.\objects\rtc_user_1.o: C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.6.0\CMSIS\Core\Include\cmsis_armcc.h
+.\objects\rtc_user_1.o: ..\..\..\Device\Include\system_BAT32G127.h
+.\objects\rtc_user_1.o: ..\..\..\Driver\inc\rtc.h

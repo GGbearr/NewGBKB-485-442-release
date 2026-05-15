@@ -1,0 +1,10 @@
+.\objects\adc_1.o: ..\..\..\Driver\src\adc.c
+.\objects\adc_1.o: ..\..\..\Device\Include\BAT32G127.h
+.\objects\adc_1.o: D:\Keil_v5\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm0plus.h
+.\objects\adc_1.o: D:\Keil_v5\ARM\ARM_Compiler_5.06u7\Bin\..\include\stdint.h
+.\objects\adc_1.o: D:\Keil_v5\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h
+.\objects\adc_1.o: D:\Keil_v5\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h
+.\objects\adc_1.o: D:\Keil_v5\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h
+.\objects\adc_1.o: ..\..\..\Device\Include\system_BAT32G127.h
+.\objects\adc_1.o: ..\..\..\Device\Source\userdefine.h
+.\objects\adc_1.o: ..\..\..\Driver\inc\adc.h

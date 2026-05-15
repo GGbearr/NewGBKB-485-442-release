@@ -1,0 +1,10 @@
+.\objects\pcbz.o: ..\..\..\Driver\src\pcbz.c
+.\objects\pcbz.o: ..\..\..\Device\Include\BAT32G127.h
+.\objects\pcbz.o: F:\ADesigned_Soft\KeilV539\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm0plus.h
+.\objects\pcbz.o: F:\ADesigned_Soft\KeilV539\Keil_V5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\pcbz.o: F:\ADesigned_Soft\KeilV539\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h
+.\objects\pcbz.o: F:\ADesigned_Soft\KeilV539\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h
+.\objects\pcbz.o: F:\ADesigned_Soft\KeilV539\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h
+.\objects\pcbz.o: ..\..\..\Device\Include\system_BAT32G127.h
+.\objects\pcbz.o: ..\..\..\Device\Source\userdefine.h
+.\objects\pcbz.o: ..\..\..\Driver\inc\pcbz.h

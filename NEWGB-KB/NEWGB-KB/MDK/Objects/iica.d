@@ -1,0 +1,10 @@
+.\objects\iica.o: ..\..\..\Driver\src\iica.c
+.\objects\iica.o: ..\..\..\Device\Source\userdefine.h
+.\objects\iica.o: ..\..\..\Device\Include\BAT32G127.h
+.\objects\iica.o: F:\ADesigned_Soft\KeilV539\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm0plus.h
+.\objects\iica.o: F:\ADesigned_Soft\KeilV539\Keil_V5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\iica.o: F:\ADesigned_Soft\KeilV539\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h
+.\objects\iica.o: F:\ADesigned_Soft\KeilV539\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h
+.\objects\iica.o: F:\ADesigned_Soft\KeilV539\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h
+.\objects\iica.o: ..\..\..\Device\Include\system_BAT32G127.h
+.\objects\iica.o: ..\..\..\Driver\inc\iica.h

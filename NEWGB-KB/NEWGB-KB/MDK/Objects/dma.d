@@ -1,0 +1,10 @@
+.\objects\dma.o: ..\..\..\Driver\src\dma.c
+.\objects\dma.o: ..\..\..\Device\Include\BAT32G127.h
+.\objects\dma.o: F:\ADesigned_Soft\KeilV539\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm0plus.h
+.\objects\dma.o: F:\ADesigned_Soft\KeilV539\Keil_V5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\dma.o: F:\ADesigned_Soft\KeilV539\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h
+.\objects\dma.o: F:\ADesigned_Soft\KeilV539\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h
+.\objects\dma.o: F:\ADesigned_Soft\KeilV539\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h
+.\objects\dma.o: ..\..\..\Device\Include\system_BAT32G127.h
+.\objects\dma.o: ..\..\..\Driver\inc\dma.h
+.\objects\dma.o: ..\..\..\Device\Source\userdefine.h

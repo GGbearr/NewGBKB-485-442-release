@@ -1,0 +1,9 @@
+.\objects\wdt.o: ..\..\..\Driver\src\wdt.c
+.\objects\wdt.o: ..\..\..\Device\Include\BAT32G127.h
+.\objects\wdt.o: F:\ADesigned_Soft\KeilV539\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm0plus.h
+.\objects\wdt.o: F:\ADesigned_Soft\KeilV539\Keil_V5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\wdt.o: F:\ADesigned_Soft\KeilV539\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h
+.\objects\wdt.o: F:\ADesigned_Soft\KeilV539\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h
+.\objects\wdt.o: F:\ADesigned_Soft\KeilV539\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h
+.\objects\wdt.o: ..\..\..\Device\Include\system_BAT32G127.h
+.\objects\wdt.o: ..\..\..\Driver\inc\wdt.h
